@@ -60,7 +60,7 @@ export const AboutUs: React.FC = () => {
             className="bg-gradient-to-r from-indigo-600 via-indigo-500 to-purple-600 hover:opacity-95 text-white text-xs sm:text-sm font-bold px-3.5 sm:px-4 py-2 rounded-xl shadow-lg shadow-indigo-600/30 flex items-center gap-1.5 transition-all cursor-pointer active:scale-95"
           >
             <Sparkles className="w-3.5 h-3.5 text-amber-300" />
-            <span>Get 5 Free Minutes</span>
+            <span>Get 5 Free Mins</span>
           </button>
         </div>
       </header>

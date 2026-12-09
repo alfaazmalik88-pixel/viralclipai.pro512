@@ -205,7 +205,7 @@ export const PricingModal: React.FC<PricingModalProps> = ({
                     <div className="mb-2">
                       <div className="flex items-baseline gap-1">
                         <span className="text-2xl sm:text-3xl font-black text-white tracking-tight">{tier.price}</span>
-                        <span className="text-[10px] text-zinc-400 font-medium">/{tier.period}</span>
+                        <span className="text-[10px] text-zinc-400 font-medium">/ {tier.period}</span>
                       </div>
 
                       {/* Minutes Badge */}
@@ -213,6 +213,9 @@ export const PricingModal: React.FC<PricingModalProps> = ({
                         <Sparkles className="w-2.5 h-2.5 text-indigo-400 shrink-0" />
                         <span>{tier.clipsCredit}</span>
                       </div>
+                      {tier.creditNote && (
+                        <p className="mt-1 text-[10px] text-zinc-400 font-medium">({tier.creditNote})</p>
+                      )}
                     </div>
 
                     {/* Features list (Compact & Clean) */}
@@ -258,7 +261,7 @@ export const PricingModal: React.FC<PricingModalProps> = ({
             </div>
             <div className="flex items-center gap-1.5">
               <Sparkles className="w-3.5 h-3.5 text-emerald-400" />
-              <span>{currency === 'INR' ? 'Razorpay UPI & Cards' : 'Whop Global Checkout'}</span>
+              <span>{currency === 'INR' ? 'Razorpay UPI & Cards' : 'Whop Monthly Subscriptions'}</span>
             </div>
           </div>
         </div>

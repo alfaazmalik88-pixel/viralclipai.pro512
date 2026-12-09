@@ -31,7 +31,7 @@ import { getRouteMetadata, CANONICAL_ALIAS_MAP } from './serverSeoHelper';
 
 export default function App() {
   const location = useLocation();
-  const { user, useMinutes } = useAuth();
+  const { user, isAuthenticated, useMinutes } = useAuth();
 
   // Reset default SEO when returning to homepage ('/')
   useEffect(() => {
@@ -748,16 +748,19 @@ export default function App() {
   };
 
   const activeClip = videoState.clips.find(c => c.id === selectedClipId) || null;
+  const showSidebar = isAuthenticated || activeTab !== 'upload' || Boolean(videoState.url) || videoState.clips.length > 0 || renderJobs.length > 0;
 
   const mainWorkspace = (
     <div className="flex flex-col h-[100dvh] w-full bg-black text-zinc-100 font-sans overflow-hidden selection:bg-indigo-500/30">
       <Header onOpenAuth={() => setIsAuthOpen(true)} onOpenPricing={handleOpenPricing} />
       <div className="flex flex-1 overflow-hidden relative">
-        <Sidebar 
-          activeTab={activeTab} 
-          setActiveTab={setActiveTab} 
-          activeRenderCount={renderJobs.length}
-        />
+        {showSidebar && (
+          <Sidebar 
+            activeTab={activeTab} 
+            setActiveTab={setActiveTab} 
+            activeRenderCount={renderJobs.length}
+          />
+        )}
         
         <main className="flex-1 flex flex-col overflow-hidden relative w-full bg-black">
           <ErrorBoundary fallbackTitle="Error loading workspace view">
@@ -903,7 +906,9 @@ function BlogSlugRedirect() {
       <Route path="/terms" element={<TermsOfService />} />
       <Route path="/refund-policy" element={<RefundPolicy />} />
 
-      {/* 2. Viral Growth & Caption Strategy Guides (5 Unique Canonical Pages) */}
+      {/* 2. Viral Growth & Caption Strategy Guides (7 Unique Canonical Pages) */}
+      <Route path="/blog/how-to-turn-long-videos-into-viral-shorts" element={<BlogArticlePage slug="blog/how-to-turn-long-videos-into-viral-shorts" />} />
+      <Route path="/blog/best-ai-clip-generator-for-youtube-reels" element={<BlogArticlePage slug="blog/best-ai-clip-generator-for-youtube-reels" />} />
       <Route path="/how-to-convert-long-youtube-videos-into-viral-shorts" element={<BlogArticlePage slug="how-to-convert-long-youtube-videos-into-viral-shorts" />} />
       <Route path="/how-to-add-alex-hormozi-captions-in-60-seconds" element={<BlogArticlePage slug="how-to-add-alex-hormozi-captions-in-60-seconds" />} />
       <Route path="/viral-hooks-formula-retain-85-percent-watch-time" element={<BlogArticlePage slug="viral-hooks-formula-retain-85-percent-watch-time" />} />

@@ -121,7 +121,7 @@ export const PricingSection: React.FC<PricingSectionProps> = ({ onOpenAuth }) =>
                   <div className="mb-2">
                     <div className="flex items-baseline gap-1">
                       <span className="text-2xl sm:text-3xl font-black text-white tracking-tight">{tier.price}</span>
-                      <span className="text-[10px] text-zinc-400 font-medium">/{tier.period}</span>
+                      <span className="text-[10px] text-zinc-400 font-medium">/ {tier.period}</span>
                     </div>
 
                   {/* Minutes Badge */}
@@ -129,6 +129,9 @@ export const PricingSection: React.FC<PricingSectionProps> = ({ onOpenAuth }) =>
                       <Sparkles className="w-2.5 h-2.5 text-indigo-400 shrink-0" />
                       <span>{tier.clipsCredit}</span>
                     </div>
+                    {tier.creditNote && (
+                      <p className="mt-1 text-[10px] text-zinc-400 font-medium">({tier.creditNote})</p>
+                    )}
                   </div>
 
                   {/* Feature List (Compact & Clean) */}
@@ -173,7 +176,7 @@ export const PricingSection: React.FC<PricingSectionProps> = ({ onOpenAuth }) =>
           <div className="flex items-center gap-2">
             <span className="text-base">🌐</span>
             <span className="text-zinc-300 font-semibold text-[11px] sm:text-xs">
-              Global Gateway Active: Pay in $ USD via Whop Payments (International Cards, Apple Pay, Google Pay)
+              Global Gateway Active: Monthly Subscriptions in $ USD via Whop Payments (International Cards, Apple Pay, Google Pay)
             </span>
           </div>
         </div>
@@ -197,8 +200,12 @@ export const PricingSection: React.FC<PricingSectionProps> = ({ onOpenAuth }) =>
           </div>
           <div className="flex flex-col items-center gap-1 p-3">
             <Crown className="w-5 h-5 text-purple-400" />
-            <span className="text-xs font-bold text-zinc-300">Lifetime Validity</span>
-            <span className="text-[11px] text-zinc-500">Credits never expire</span>
+            <span className="text-xs font-bold text-zinc-300">
+              {currency === 'INR' ? 'Lifetime Validity' : 'Cancel Anytime'}
+            </span>
+            <span className="text-[11px] text-zinc-500">
+              {currency === 'INR' ? 'Credits never expire' : 'Credits reset monthly'}
+            </span>
           </div>
         </div>
       </div>

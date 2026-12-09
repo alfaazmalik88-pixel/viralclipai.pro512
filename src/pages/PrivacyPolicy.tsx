@@ -50,7 +50,7 @@ export const PrivacyPolicy = () => {
 
           <CallToActionBanner 
             title="Privacy First AI Video Repurposing"
-            subtitle="Your raw video files never leave your device. Try our 5 minutes free trial with 100% data safety."
+            subtitle="Your raw video files never leave your device. Try our 5 Mins free trial with 100% data safety."
           />
         </div>
       </div>

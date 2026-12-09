@@ -45,7 +45,7 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({
             planId: activeTier.id,
-            amount: activeTier.numericPrice || 5,
+            amount: activeTier.numericPrice || 4.99,
             customerEmail: user?.email || '',
             customerName: user?.name || 'Creator',
             customerId: user?.id || `cust_${Date.now()}`
@@ -278,7 +278,7 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({
               <div className="text-right">
                 <div className="text-2xl sm:text-3xl font-black text-white">{activeTier.price}</div>
                 <div className="text-[10px] text-emerald-400 font-bold uppercase tracking-wider">
-                  {currency === 'INR' ? 'INR (₹)' : 'USD ($)'}
+                  {currency === 'INR' ? 'INR (₹)' : 'USD ($) / month'}
                 </div>
               </div>
             </div>
@@ -291,7 +291,7 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({
                 </div>
                 <div>
                   <p className="font-bold text-white text-[11px] sm:text-xs">
-                    {currency === 'INR' ? 'Razorpay Payments • UPI & Cards' : 'Whop Payments • Global Checkout'}
+                    {currency === 'INR' ? 'Razorpay Payments • UPI & Cards' : 'Whop Payments • Monthly Subscription'}
                   </p>
                   <p className="text-[10px] text-zinc-400">
                     {currency === 'INR'
@@ -305,14 +305,23 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({
               </span>
             </div>
 
-            {/* 100% One-Time Payment Guarantee: No Auto-Debit */}
+            {/* Billing Guarantee Banner */}
             <div className="bg-emerald-950/30 border border-emerald-500/30 rounded-xl p-2.5 flex items-center gap-2.5">
               <div className="w-6 h-6 rounded-lg bg-emerald-500/20 text-emerald-400 flex items-center justify-center shrink-0">
                 <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
               </div>
               <div className="text-[11px] leading-tight">
-                <span className="text-white font-bold block">100% One-Time Payment • No Auto-Debit</span>
-                <span className="text-emerald-300/90 text-[10px]">Your account will NEVER be charged automatically. Zero recurring billing.</span>
+                {currency === 'INR' ? (
+                  <>
+                    <span className="text-white font-bold block">100% One-Time Payment • No Auto-Debit</span>
+                    <span className="text-emerald-300/90 text-[10px]">Your account will NEVER be charged automatically. Zero recurring billing.</span>
+                  </>
+                ) : (
+                  <>
+                    <span className="text-white font-bold block">Monthly Subscription via Whop • Cancel Anytime</span>
+                    <span className="text-emerald-300/90 text-[10px]">Credits reset monthly. Manage or cancel your subscription anytime on Whop.</span>
+                  </>
+                )}
               </div>
             </div>
 
@@ -331,7 +340,7 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({
                 ) : (
                   <>
                     <Lock className="w-4 h-4 text-indigo-200" />
-                    <span>{currency === 'INR' ? `Pay ${activeTier.price} INR` : `Pay ${activeTier.price} USD`}</span>
+                    <span>{currency === 'INR' ? `Pay ${activeTier.price} INR` : `Subscribe Now • ${activeTier.price}/mo`}</span>
                     <ArrowRight className="w-4 h-4" />
                   </>
                 )}
@@ -340,7 +349,11 @@ export const CheckoutModal: React.FC<CheckoutModalProps> = ({
               <div className="flex flex-col items-center justify-center gap-1 text-[10px] text-zinc-400">
                 <div className="flex items-center gap-1.5 text-emerald-400 font-semibold">
                   <ShieldCheck className="w-3.5 h-3.5 text-emerald-400" />
-                  <span>One-Time Charge Only • No Auto-Pay • No Subscriptions</span>
+                  <span>
+                    {currency === 'INR'
+                      ? 'One-Time Charge Only • No Auto-Pay • No Subscriptions'
+                      : 'Monthly Subscription • Credits Reset Monthly • Cancel Anytime'}
+                  </span>
                 </div>
                 <span className="text-zinc-500 text-[9px] text-center">
                   {currency === 'INR'

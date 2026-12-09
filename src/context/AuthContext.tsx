@@ -43,6 +43,14 @@ const PLAN_MINUTES: Record<string, { minutes: number; name: string }> = {
   agency: { minutes: 500, name: 'Agency Pack (4K)' }
 };
 
+const PLAN_MINUTES_USD: Record<string, { minutes: number; name: string }> = {
+  free: { minutes: 5, name: 'Free Trial' },
+  starter: { minutes: 60, name: 'Starter Plan' },
+  creator: { minutes: 180, name: 'Creator Plan' },
+  pro: { minutes: 450, name: 'Pro Plan' },
+  agency: { minutes: 1000, name: 'Agency Plan' }
+};
+
 export const DEFAULT_USER: User = {
   id: 'usr_free_trial',
   name: 'Free Creator',
@@ -377,7 +385,8 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
       } catch (e) {}
     }
     if (!currentUser) return;
-    const meta = PLAN_MINUTES[planId] || { minutes: 30, name: 'Starter Pack' };
+    const planMap = currency === 'USD' ? PLAN_MINUTES_USD : PLAN_MINUTES;
+    const meta = planMap[planId] || (currency === 'USD' ? { minutes: 60, name: 'Starter Plan' } : { minutes: 30, name: 'Starter Pack' });
 
     const updatedUser: User = {
       ...currentUser,

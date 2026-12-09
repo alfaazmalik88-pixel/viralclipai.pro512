@@ -89,11 +89,11 @@ export const Header: React.FC<HeaderProps> = ({ onOpenAuth, onOpenPricing }) => 
       </div>
 
       {/* Center Navigation Links */}
-      <div className="hidden sm:flex items-center gap-2 shrink-0">
+      <nav className="flex items-center gap-1.5 sm:gap-2 shrink-0">
         <Link
           to="/"
-          className={`px-3 py-1.5 rounded-xl text-xs font-bold transition-all ${
-            location.pathname === '/' ? 'text-white bg-zinc-900 border border-zinc-800 shadow-sm' : 'text-zinc-400 hover:text-white'
+          className={`hidden sm:inline-flex px-3 py-1.5 rounded-xl text-xs font-bold transition-all ${
+            location.pathname === '/' ? 'text-white bg-zinc-900 border border-zinc-800 shadow-sm' : 'text-zinc-300 hover:text-white'
           }`}
         >
           AI Generator
@@ -101,36 +101,27 @@ export const Header: React.FC<HeaderProps> = ({ onOpenAuth, onOpenPricing }) => 
 
         <Link
           to="/blog"
-          className={`px-3 py-1.5 rounded-xl text-xs font-bold transition-all flex items-center gap-1.5 ${
-            location.pathname === '/blog' || location.pathname === '/guides' ? 'text-white bg-zinc-900 border border-zinc-800 shadow-sm' : 'text-zinc-400 hover:text-white'
+          className={`hidden sm:inline-flex px-3 py-1.5 rounded-xl text-xs font-bold transition-all items-center gap-1.5 ${
+            location.pathname === '/blog' || location.pathname === '/guides' ? 'text-white bg-zinc-900 border border-zinc-800 shadow-sm' : 'text-zinc-300 hover:text-white'
           }`}
         >
           <BookOpen className="w-3.5 h-3.5 text-indigo-400" />
           <span>Viral Guides</span>
         </Link>
 
-        {/* Pricing Button */}
+        {/* Single Clear Pricing / Plans Link */}
         <button
           type="button"
           onClick={handlePricingClick}
-          className="px-3 py-1.5 rounded-xl text-xs font-bold flex items-center gap-1.5 transition-all text-amber-300 hover:text-amber-200 bg-amber-500/10 hover:bg-amber-500/20 border border-amber-500/20 cursor-pointer shadow-sm active:scale-95 shrink-0"
+          className="px-2.5 sm:px-3 py-1.5 rounded-xl text-xs font-bold flex items-center gap-1.5 transition-all text-amber-300 hover:text-amber-200 bg-amber-500/10 hover:bg-amber-500/20 border border-amber-500/25 cursor-pointer shadow-sm active:scale-95 shrink-0"
         >
           <Zap className="w-3.5 h-3.5 fill-amber-400 text-amber-400" />
-          <span>Plans (₹49 / $5)</span>
+          <span>Plans</span>
         </button>
-      </div>
+      </nav>
 
-      {/* Right Actions: Plans & Google Login / Profile Dropdown */}
+      {/* Right Actions: Google Login / Profile Dropdown */}
       <div className="flex items-center gap-2 sm:gap-2.5 md:gap-3 shrink-0">
-        <button
-          type="button"
-          onClick={handlePricingClick}
-          className="flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-xl bg-amber-500/15 hover:bg-amber-500/25 border border-amber-500/30 text-amber-300 text-xs font-bold active:scale-95 transition-all shadow-sm cursor-pointer shrink-0"
-        >
-          <Zap className="w-3.5 h-3.5 fill-amber-400 text-amber-400" />
-          <span className="hidden xs:inline sm:inline">Plans (₹49)</span>
-          <span className="xs:hidden sm:hidden">Plans</span>
-        </button>
 
         {/* Authenticated: Google User Profile Dropdown */}
         {isAuthenticated && user ? (

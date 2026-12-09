@@ -75,7 +75,7 @@ export const BlogArticlePage: React.FC<BlogArticlePageProps> = ({ slug: propSlug
   useEffect(() => {
     if (!article) return;
 
-    const canonicalSlugPath = `/${article.slug}`;
+    const canonicalSlugPath = `/${article.slug.replace(/^\/+/, '')}`;
     const pageTitle = routeMeta.title || `${article.title} | ViralClip AI`;
     const pageDesc = routeMeta.description || article.description || article.summary || '';
     const pageKeywords = routeMeta.keywords || article.keywords || [
@@ -362,51 +362,63 @@ export const BlogArticlePage: React.FC<BlogArticlePageProps> = ({ slug: propSlug
                     </h3>
                   );
                 }
+                const renderInline = (text: string) => {
+                  const tokens = text.split(/(\*\*.*?\*\*|\[[^\]]+\]\([^)]+\))/g);
+                  return tokens.map((tok, ti) => {
+                    if (tok.startsWith('**') && tok.endsWith('**')) {
+                      return <strong key={ti} className="text-white font-bold">{tok.slice(2, -2)}</strong>;
+                    }
+                    const linkMatch = tok.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
+                    if (linkMatch) {
+                      const [, label, href] = linkMatch;
+                      if (href.startsWith('/')) {
+                        return (
+                          <Link
+                            key={ti}
+                            to={href}
+                            className="text-indigo-400 hover:text-indigo-300 underline underline-offset-2 font-semibold transition-colors"
+                          >
+                            {label}
+                          </Link>
+                        );
+                      }
+                      return (
+                        <a
+                          key={ti}
+                          href={href}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="text-indigo-400 hover:text-indigo-300 underline underline-offset-2 font-semibold transition-colors"
+                        >
+                          {label}
+                        </a>
+                      );
+                    }
+                    return tok;
+                  });
+                };
                 if (trimmed.startsWith('* ') || trimmed.startsWith('- ')) {
-                  const raw = trimmed.slice(2);
-                  const parts = raw.split(/(\*\*.*?\*\*)/g);
                   return (
                     <div key={idx} className="flex items-start gap-2.5 pl-2 text-zinc-300">
                       <span className="w-1.5 h-1.5 rounded-full bg-indigo-400 mt-2 shrink-0" />
-                      <div>
-                        {parts.map((p, pi) => {
-                          if (p.startsWith('**') && p.endsWith('**')) {
-                            return <strong key={pi} className="text-white font-bold">{p.slice(2, -2)}</strong>;
-                          }
-                          return p;
-                        })}
-                      </div>
+                      <div>{renderInline(trimmed.slice(2))}</div>
                     </div>
                   );
                 }
                 const numMatch = trimmed.match(/^(\d+)\.\s+(.*)$/);
                 if (numMatch) {
-                  const parts = numMatch[2].split(/(\*\*.*?\*\*)/g);
                   return (
                     <div key={idx} className="flex items-start gap-3 pl-2 text-zinc-300">
                       <span className="w-5 h-5 rounded-full bg-indigo-600/30 text-indigo-300 font-bold text-xs flex items-center justify-center shrink-0 mt-0.5 border border-indigo-500/30">
                         {numMatch[1]}
                       </span>
-                      <div>
-                        {parts.map((p, pi) => {
-                          if (p.startsWith('**') && p.endsWith('**')) {
-                            return <strong key={pi} className="text-white font-bold">{p.slice(2, -2)}</strong>;
-                          }
-                          return p;
-                        })}
-                      </div>
+                      <div>{renderInline(numMatch[2])}</div>
                     </div>
                   );
                 }
-                const parts = trimmed.split(/(\*\*.*?\*\*)/g);
                 return (
                   <p key={idx} className="leading-relaxed text-zinc-300">
-                    {parts.map((p, pi) => {
-                      if (p.startsWith('**') && p.endsWith('**')) {
-                        return <strong key={pi} className="text-white font-bold">{p.slice(2, -2)}</strong>;
-                      }
-                      return p;
-                    })}
+                    {renderInline(trimmed)}
                   </p>
                 );
               })}

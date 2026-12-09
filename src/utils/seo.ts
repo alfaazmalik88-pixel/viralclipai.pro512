@@ -13,8 +13,8 @@ export interface SeoConfig {
   siteName?: string;
 }
 
-const DEFAULT_SITE_TITLE = "ViralClip AI – Free Long Video to Shorts Converter AI";
-const DEFAULT_SITE_DESC = "Turn long videos into viral shorts, TikToks & Reels in seconds. Free instant AI clip generator with animated captions. Try it now!";
+const DEFAULT_SITE_TITLE = "ViralClip AI – Instant AI Clip Generator & Video to Shorts Converter";
+const DEFAULT_SITE_DESC = "Turn long videos into viral shorts in seconds with our AI clip maker and video to shorts converter AI. Free trial available, 1080p HD exports with zero watermarks.";
 const DEFAULT_IMAGE_URL = "https://viralclipai.pro/logo.svg";
 const BASE_ORIGIN = "https://viralclipai.pro";
 
@@ -153,6 +153,9 @@ export function resetDefaultSeo() {
       'viralclipai',
       'send clip ai',
       'kya hota he',
+      'ai clip generator 2027',
+      'video to shorts converter ai 2027',
+      'best ai clip maker 2027',
       'auto caption generator',
       'animated captions for shorts',
       'alex hormozi subtitles',

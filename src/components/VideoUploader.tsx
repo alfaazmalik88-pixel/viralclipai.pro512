@@ -206,8 +206,8 @@ export const VideoUploader: React.FC<VideoUploaderProps> = ({
               </span>{' '}
               in Seconds
             </h1>
-            <p className="text-zinc-400 text-sm md:text-base max-w-xl mx-auto leading-relaxed">
-              Upload any podcast, interview, or lecture. Our AI finds the high-retention moments, applies Part 1, Part 2 Series Tags, and crops to 9:16 vertical without watermarks.
+            <p className="text-zinc-400 text-sm md:text-base max-w-2xl mx-auto leading-relaxed">
+              Upload any podcast, interview, or YouTube video to our instant AI clip generator and long to short video converter AI. Our AI viral clip maker and short clip maker finds high-retention moments, adds Part 1 &amp; Part 2 Series Tags, and crops to 9:16 vertical with zero watermarks.
             </p>
           </div>
 
@@ -396,6 +396,27 @@ export const VideoUploader: React.FC<VideoUploaderProps> = ({
                       {isPlan4KSupported(user?.plan) ? '✨ 4K Upload Active (Pro/Agency)' : 'Pro & Agency: 4K Upload'}
                     </span>
                   </div>
+
+                  {/* Quick Demo Video Link directly inside upload container below file format requirements */}
+                  <div className="mt-4 pt-3 border-t border-zinc-800/70 flex items-center justify-center gap-2">
+                    <span className="text-xs text-zinc-400">No video handy?</span>
+                    <button
+                      type="button"
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        handleTryDemo();
+                      }}
+                      disabled={isGeneratingDemo}
+                      className="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-zinc-900/80 hover:bg-zinc-800 border border-zinc-700 hover:border-indigo-500/50 text-indigo-300 hover:text-white text-xs font-semibold transition-all cursor-pointer active:scale-95"
+                    >
+                      {isGeneratingDemo ? (
+                        <div className="w-3.5 h-3.5 border-2 border-indigo-300 border-t-transparent rounded-full animate-spin" />
+                      ) : (
+                        <Play className="w-3 h-3 fill-indigo-400 text-indigo-400" />
+                      )}
+                      <span>Try Demo Video</span>
+                    </button>
+                  </div>
                 </div>
               )}
 
@@ -406,24 +427,6 @@ export const VideoUploader: React.FC<VideoUploaderProps> = ({
                 accept="video/mp4,video/webm,video/quicktime"
                 className="hidden"
               />
-            </div>
-
-            {/* Quick Demo Video Launcher */}
-            <div className="flex items-center justify-center gap-2 pt-2">
-              <span className="text-xs text-zinc-400">Want to test without uploading?</span>
-              <button
-                type="button"
-                onClick={handleTryDemo}
-                disabled={isGeneratingDemo}
-                className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-indigo-600/20 hover:bg-indigo-600/30 border border-indigo-500/40 text-indigo-300 hover:text-white text-xs font-bold transition-all cursor-pointer active:scale-95 shadow-sm"
-              >
-                {isGeneratingDemo ? (
-                  <div className="w-3.5 h-3.5 border-2 border-indigo-300 border-t-transparent rounded-full animate-spin" />
-                ) : (
-                  <Sparkles className="w-3.5 h-3.5 text-yellow-400" />
-                )}
-                <span>Try Demo Video</span>
-              </button>
             </div>
         </div>
 

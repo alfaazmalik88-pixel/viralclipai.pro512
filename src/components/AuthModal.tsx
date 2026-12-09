@@ -81,7 +81,7 @@ export const AuthModal: React.FC<AuthModalProps> = ({ isOpen, onClose }) => {
         {/* Free Plan Onboarding Badge */}
         <div className="mb-5 inline-flex items-center gap-1.5 px-3 py-1.5 bg-indigo-500/15 border border-indigo-500/30 rounded-xl text-xs font-semibold text-indigo-300">
           <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
-          <span>Includes Free Trial Plan (5 Minutes • Zero Watermark)</span>
+          <span>Includes Free Trial Plan (5 Mins • Zero Watermark)</span>
         </div>
 
         {/* Error message */}

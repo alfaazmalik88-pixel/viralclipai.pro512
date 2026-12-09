@@ -134,7 +134,7 @@ export const BlogPage: React.FC = () => {
               className="bg-gradient-to-r from-indigo-600 via-indigo-500 to-purple-600 hover:opacity-95 text-white text-xs sm:text-sm font-bold px-3.5 sm:px-4 py-2 rounded-xl shadow-lg shadow-indigo-600/30 flex items-center gap-1.5 transition-all cursor-pointer active:scale-95"
             >
               <Sparkles className="w-3.5 h-3.5 text-amber-300" />
-              <span>Get 5 Free Minutes</span>
+              <span>Get 5 Free Mins</span>
             </button>
           </div>
         </div>
@@ -373,7 +373,7 @@ export const BlogPage: React.FC = () => {
               className="w-full sm:w-auto bg-gradient-to-r from-indigo-600 via-indigo-500 to-purple-600 hover:opacity-95 active:scale-95 text-white font-extrabold text-sm sm:text-base py-3.5 px-8 rounded-2xl shadow-xl shadow-indigo-600/30 flex items-center justify-center gap-2 transition-all cursor-pointer"
             >
               <Sparkles className="w-4 h-4 text-amber-300" />
-              <span>Try ViralClip AI Now – Get 5 Free Minutes</span>
+              <span>Try ViralClip AI Now – Get 5 Free Mins</span>
               <ArrowRight className="w-4 h-4" />
             </button>
           </div>
@@ -385,7 +385,7 @@ export const BlogPage: React.FC = () => {
             </span>
             <span className="flex items-center gap-1.5">
               <Check className="w-4 h-4 text-indigo-400" />
-              Free 5 Minutes Trial
+              Free 5 Mins Trial
             </span>
             <span className="flex items-center gap-1.5">
               <Zap className="w-4 h-4 text-amber-400" />
@@ -595,7 +595,7 @@ export const BlogPage: React.FC = () => {
                   className="w-full bg-gradient-to-r from-indigo-600 via-indigo-500 to-purple-600 hover:opacity-95 active:scale-95 text-white font-extrabold text-sm py-3.5 px-6 rounded-2xl shadow-xl shadow-indigo-600/30 flex items-center justify-center gap-2 transition-all cursor-pointer"
                 >
                   <Sparkles className="w-4 h-4 text-amber-300" />
-                  <span>Try ViralClip AI Now – Get 5 Free Minutes</span>
+                  <span>Try ViralClip AI Now – Get 5 Free Mins</span>
                   <ArrowRight className="w-4 h-4" />
                 </button>
               </div>

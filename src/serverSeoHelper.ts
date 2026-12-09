@@ -47,12 +47,12 @@ export const STATIC_ROUTE_METADATA: Record<string, RouteMeta> = {
   // 1. CORE PLATFORM & POLICY PAGES (9 Pages)
   // ============================================================================
   '/': {
-    title: 'ViralClip AI – Free Long Video to Shorts Converter AI',
-    description: 'Turn long videos into viral shorts, TikToks & Reels in seconds. Free instant AI clip generator with animated captions. Try it now!',
+    title: 'ViralClip AI – Instant AI Clip Generator & Video to Shorts Converter',
+    description: 'Turn long videos into viral shorts in seconds with our AI clip maker and video to shorts converter AI. Free trial available, 1080p HD exports with zero watermarks.',
     canonical: `${BASE_URL}/`,
     ogType: 'website',
     schemaType: 'SoftwareApplication',
-    headline: 'Free Long Video to Viral Shorts Converter AI',
+    headline: 'Instant AI Clip Generator & Video to Shorts Converter',
     keywords: [
       'video to shorts converter ai',
       'how to turn long videos into viral shorts',
@@ -79,6 +79,9 @@ export const STATIC_ROUTE_METADATA: Record<string, RouteMeta> = {
       'viralclipai',
       'send clip ai',
       'kya hota he',
+      'ai clip generator 2027',
+      'video to shorts converter ai 2027',
+      'best ai clip maker 2027',
       'auto caption generator',
       'animated captions for shorts',
       'alex hormozi subtitles',
@@ -153,8 +156,46 @@ export const STATIC_ROUTE_METADATA: Record<string, RouteMeta> = {
   },
 
   // ============================================================================
-  // 2. VIRAL GROWTH & CAPTION STRATEGY GUIDES (5 Pages)
+  // 2. VIRAL GROWTH & CAPTION STRATEGY GUIDES (7 Pages)
   // ============================================================================
+  '/blog/how-to-turn-long-videos-into-viral-shorts': {
+    title: 'How to Turn Long Videos into Viral Shorts with AI (2026–2027 Guide) | ViralClip AI',
+    description: 'Learn how to turn long videos into viral shorts in minutes using our video to shorts converter AI and short clip maker. Free trial with 1080p HD exports & zero watermarks.',
+    canonical: `${BASE_URL}/blog/how-to-turn-long-videos-into-viral-shorts`,
+    ogType: 'article',
+    schemaType: 'Article',
+    articleDate: '2026-11-26',
+    headline: 'How to Turn Long Videos into Viral Shorts (2026–2027 Complete Guide)',
+    keywords: [
+      'how to turn long videos into viral shorts',
+      'video to shorts converter ai',
+      'short clip maker',
+      'viral clips ai',
+      'long to short video converter ai free',
+      'create ai clip',
+      'video to shorts converter ai 2027'
+    ]
+  },
+  '/blog/best-ai-clip-generator-for-youtube-reels': {
+    title: 'Best Instant AI Clip Generator for YouTube Shorts & Reels (2026–2027) | ViralClip AI',
+    description: 'Discover the best instant AI clip generator and AI clip maker for YouTube Shorts, Instagram Reels, and TikTok. Try long video to short video AI free with zero watermarks.',
+    canonical: `${BASE_URL}/blog/best-ai-clip-generator-for-youtube-reels`,
+    ogType: 'article',
+    schemaType: 'Article',
+    articleDate: '2026-11-26',
+    headline: 'Best Instant AI Clip Generator for YouTube Shorts, Reels & TikTok (2026–2027)',
+    keywords: [
+      'instant ai clip generator',
+      'ai clip maker',
+      'long video to short video ai free',
+      'clip generator',
+      'free clipping ai',
+      'clipping ai free',
+      'video clip generator',
+      'ai viral clip maker',
+      'best ai clip generator 2027'
+    ]
+  },
   '/how-to-convert-long-youtube-videos-into-viral-shorts': {
     title: 'How to Convert Long YouTube Videos into 10 Viral Shorts | ViralClip AI',
     description: 'Turn a 60-minute podcast or YouTube interview into 10 high-performing Shorts, Reels, and TikToks in under 5 minutes without manual timeline editing.',
@@ -183,7 +224,7 @@ export const STATIC_ROUTE_METADATA: Record<string, RouteMeta> = {
     headline: 'Viral Hooks Formula: Retain 85%+ Watch Time on Shorts & Reels'
   },
   '/shorts-seo-secrets-rank-number-1-youtube-explore': {
-    title: 'YouTube Shorts SEO Secrets: Rank #1 on Explore & Search (2026) | ViralClip AI',
+    title: 'YouTube Shorts SEO Secrets: Rank #1 on Explore & Search (2026–2027) | ViralClip AI',
     description: 'The proven step-by-step spoken keyword and metadata SEO strategy to rank YouTube Shorts #1 on Search and trigger the Explore feed algorithm.',
     canonical: `${BASE_URL}/shorts-seo-secrets-rank-number-1-youtube-explore`,
     ogType: 'article',
@@ -205,7 +246,7 @@ export const STATIC_ROUTE_METADATA: Record<string, RouteMeta> = {
   // 3. COMPETITOR ALTERNATIVES & COMPARISONS (13 Pages — 1 Per Tool)
   // ============================================================================
   '/opus-clip-alternative': {
-    title: 'Best Opus Clip Alternative (2026) – Pay-As-You-Go From ₹49 | ViralClip AI',
+    title: 'Best Opus Clip Alternative (2026–2027) – Pay-As-You-Go From ₹49 | ViralClip AI',
     description: 'Looking for the best Opus Clip alternative? Avoid $15–$29/mo recurring subscriptions and expiring credits. Get lifetime credits, 1080p HD & zero watermark.',
     canonical: `${BASE_URL}/opus-clip-alternative`,
     ogType: 'website',

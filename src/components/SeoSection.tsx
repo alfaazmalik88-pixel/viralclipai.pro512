@@ -81,10 +81,10 @@ const DemoVideoPlayer: React.FC<{ onLoadDemo?: () => void }> = ({ onLoadDemo }) 
           <button
             type="button"
             onClick={onLoadDemo}
-            className="w-full sm:w-auto px-5 py-2.5 rounded-xl bg-gradient-to-r from-yellow-400 via-amber-400 to-yellow-500 hover:from-yellow-300 hover:to-amber-400 text-zinc-950 font-black text-xs sm:text-sm flex items-center justify-center gap-2 shadow-lg shadow-yellow-500/25 hover:shadow-yellow-400/40 hover:scale-[1.02] transition-all cursor-pointer active:scale-95 shrink-0"
+            className="w-full sm:w-auto px-4 py-2 rounded-xl bg-transparent hover:bg-zinc-900 border border-zinc-700 hover:border-zinc-500 text-zinc-200 hover:text-white font-semibold text-xs sm:text-sm flex items-center justify-center gap-2 transition-all cursor-pointer active:scale-95 shrink-0"
           >
-            <Zap className="w-4 h-4 fill-zinc-950 text-zinc-950" />
-            <span>⚡ Try Free Demo (1-Click)</span>
+            <Play className="w-3.5 h-3.5 text-zinc-300" />
+            <span>Try Free Demo</span>
           </button>
         )}
       </div>
@@ -198,7 +198,7 @@ const DemoVideoPlayer: React.FC<{ onLoadDemo?: () => void }> = ({ onLoadDemo }) 
       </div>
 
       <p className="text-zinc-400 text-xs font-medium text-center mt-2.5 max-w-xl">
-        Watch the 10-second demo above, or click <span className="text-yellow-400 font-bold">&quot;⚡ Try Free Demo (1-Click)&quot;</span> to analyze clips in the AI Studio!
+        Watch the 10-second demo above, or click <span className="text-zinc-200 font-semibold">&quot;Try Free Demo&quot;</span> to analyze clips in the AI Studio!
       </p>
     </div>
   );
@@ -254,20 +254,20 @@ export const SeoSection: React.FC<SeoSectionProps> = ({ onLoadDemo }) => {
 
   const faqs = [
     {
-      q: 'Is ViralClip AI free to use?',
-      a: 'Yes! Every new creator gets 5 free processing minutes as a one-time trial to test out 1080p rendering and animated captions without paying anything. Lifetime top-up packs start at just ₹49 ($4.99).'
+      q: 'How to turn long videos into viral shorts?',
+      a: 'Upload any long video (podcast, interview, webinar, or vlog up to 5GB) to our video to shorts converter AI. Our instant AI clip generator automatically detects high-retention hooks, reframes to 9:16 vertical, adds Alex Hormozi animated captions, and exports clean 1080p clips ready for YouTube Shorts, Reels, and TikTok.'
     },
     {
-      q: 'Does it leave any watermark?',
-      a: 'Never! All generated shorts, reels, and TikToks are 100% clean with zero watermarks across all plans.'
+      q: 'Is there a free AI clipping trial?',
+      a: 'Yes! Every new creator gets a 5 Mins free one-time trial to test our long video to short video AI free—including 1080p Full HD rendering, dynamic captions, and zero watermarks with no credit card required. Paid plans start at ₹49 (India) or $4.99/month (Global).'
     },
     {
-      q: 'Are animated Alex Hormozi captions included?',
-      a: 'Yes, dynamic animated captions with active word karaoke highlights (yellow, green, cyan) are automatically generated with 98%+ accuracy.'
+      q: 'Does this AI viral clip maker add watermarks to exported shorts?',
+      a: 'Never. Every short you create with our AI clip maker and short clip maker exports 100% clean in 1080p Full HD with zero watermarks across both the free trial and paid plans.'
     },
     {
-      q: 'What video formats and sizes are supported?',
-      a: 'You can upload up to 5GB video files in MP4, MOV, WEBM, AVI, or MKV. Export in vertical 9:16, square 1:1, or 16:9 cinema in 1080p Full HD.'
+      q: 'What makes this video clip generator better for Shorts, Reels, and TikTok?',
+      a: 'Our long to short video converter AI combines automated viral moment detection, word-by-word animated captions in 18+ languages, automatic Part 1 & Part 2 series tags, and 9:16 vertical reframing in one fast browser workflow.'
     }
   ];
 
@@ -280,39 +280,39 @@ export const SeoSection: React.FC<SeoSectionProps> = ({ onLoadDemo }) => {
           {/* Top Pill */}
           <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-indigo-500/10 border border-indigo-500/25 text-indigo-300 text-[11px] font-bold shadow-xs">
             <Sparkles className="w-3.5 h-3.5 text-indigo-400" />
-            <span>Turn Long Videos into 10+ Viral Shorts in 30 Seconds</span>
+            <span>Instant AI Clip Generator • Video to Shorts Converter AI</span>
           </div>
 
           <h2 className="text-2xl sm:text-4xl font-black text-white leading-tight tracking-tight">
-            Repurpose Podcasts & Videos with <span className="bg-gradient-to-r from-indigo-400 via-purple-300 to-cyan-400 bg-clip-text text-transparent">Zero Watermark</span>
+            The AI Viral Clip Maker &amp; Video Clip Generator with <span className="bg-gradient-to-r from-indigo-400 via-purple-300 to-cyan-400 bg-clip-text text-transparent">Zero Watermark</span>
           </h2>
           
           <p className="text-zinc-400 text-xs sm:text-sm leading-relaxed max-w-2xl">
-            Auto-detect viral moments, add Hormozi animated captions, insert Part 1 & Part 2 series tags, and export crisp 1080p Full HD clips ready for YouTube Shorts, Reels & TikTok.
+            Create AI clips in seconds with our long to short video converter AI and short clip maker. Auto-detect viral moments, add Hormozi animated captions, insert Part 1 &amp; Part 2 series tags, and export crisp 1080p Full HD clips ready for YouTube Shorts, Reels &amp; TikTok.
           </p>
 
           {/* High-Conversion Value Badges */}
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 pt-1">
             <div className="bg-zinc-900/60 border border-zinc-800 rounded-xl p-2 text-center">
-              <span className="text-amber-400 font-extrabold text-xs block">⚡ 10x Faster</span>
+              <span className="text-amber-400 font-extrabold text-xs block">⚡ Instant Clip Generator</span>
               <span className="text-[10px] text-zinc-400">Zero manual cutting</span>
             </div>
             <div className="bg-zinc-900/60 border border-zinc-800 rounded-xl p-2 text-center">
               <span className="text-indigo-400 font-extrabold text-xs block">🛡️ 0 Watermark</span>
-              <span className="text-[10px] text-zinc-400">Pure creator branding</span>
+              <span className="text-[10px] text-zinc-400">Clean AI clip maker</span>
             </div>
             <div className="bg-zinc-900/60 border border-zinc-800 rounded-xl p-2 text-center">
               <span className="text-cyan-400 font-extrabold text-xs block">✨ Hormozi Subs</span>
               <span className="text-[10px] text-zinc-400">Word-by-word highlights</span>
             </div>
             <div className="bg-zinc-900/60 border border-zinc-800 rounded-xl p-2 text-center">
-              <span className="text-purple-400 font-extrabold text-xs block">💎 1080p HD</span>
-              <span className="text-[10px] text-zinc-400">Crisp high bitrate</span>
+              <span className="text-purple-400 font-extrabold text-xs block">💎 1080p HD Shorts</span>
+              <span className="text-[10px] text-zinc-400">Short clip maker export</span>
             </div>
           </div>
 
-          {/* Quick Action Buttons */}
-          <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5 pt-2">
+          {/* Quick Action Button + Helper Text */}
+          <div className="flex flex-col items-center sm:items-start gap-1.5 pt-2">
             <button 
               type="button"
               onClick={() => {
@@ -321,9 +321,12 @@ export const SeoSection: React.FC<SeoSectionProps> = ({ onLoadDemo }) => {
               }}
               className="h-11 px-5 rounded-xl text-xs sm:text-sm font-bold flex items-center justify-center gap-2 text-zinc-100 border border-zinc-700 bg-zinc-900 hover:bg-zinc-800 active:scale-95 transition-all cursor-pointer shadow-sm"
             >
-              <span>See Plans (₹49 / $4.99) • 5 Mins Free Trial</span>
+              <span>See Plans &amp; Trial</span>
               <ArrowRight className="w-4 h-4" />
             </button>
+            <span className="text-[11px] text-zinc-400 font-medium">
+              Plans from ₹49 / $4.99 • Includes 5 Mins One-Time Trial
+            </span>
           </div>
 
           {/* Official Demo Video Player */}
@@ -333,8 +336,8 @@ export const SeoSection: React.FC<SeoSectionProps> = ({ onLoadDemo }) => {
         {/* 3-Step Visual Process (Compact 3-Card Grid) */}
         <div className="space-y-4">
           <div className="text-center">
-            <h3 className="text-lg sm:text-xl font-bold text-white tracking-tight">How It Works in 3 Quick Steps</h3>
-            <p className="text-xs text-zinc-400 mt-0.5">From raw video to viral shorts ready to publish</p>
+            <h2 className="text-lg sm:text-xl font-bold text-white tracking-tight">How to Turn Long Videos into Viral Shorts in 3 Steps</h2>
+            <p className="text-xs text-zinc-400 mt-0.5">Use our video to shorts converter AI to go from raw video to publish-ready viral clips</p>
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
@@ -342,9 +345,9 @@ export const SeoSection: React.FC<SeoSectionProps> = ({ onLoadDemo }) => {
               <div className="w-8 h-8 rounded-xl bg-indigo-500/15 border border-indigo-500/30 flex items-center justify-center text-indigo-400 font-black text-xs">
                 1
               </div>
-              <h4 className="text-xs sm:text-sm font-bold text-white">Upload Your Video</h4>
+              <h3 className="text-xs sm:text-sm font-bold text-white">Upload Your Long Video</h3>
               <p className="text-[11px] text-zinc-400 leading-relaxed">
-                Select your video up to 5GB or try our preloaded demo clip in 1 click.
+                Drop any video up to 5GB into our video clip generator or try the preloaded demo in 1 click.
               </p>
             </div>
 
@@ -352,9 +355,9 @@ export const SeoSection: React.FC<SeoSectionProps> = ({ onLoadDemo }) => {
               <div className="w-8 h-8 rounded-xl bg-purple-500/15 border border-purple-500/30 flex items-center justify-center text-purple-400 font-black text-xs">
                 2
               </div>
-              <h4 className="text-xs sm:text-sm font-bold text-white">AI Detects Viral Clips</h4>
+              <h3 className="text-xs sm:text-sm font-bold text-white">Create AI Clips Automatically</h3>
               <p className="text-[11px] text-zinc-400 leading-relaxed">
-                Auto-frames 9:16 vertical, adds animated subtitles, and generates Part 1 & 2 badges.
+                Our AI viral clip maker frames 9:16 vertical, syncs animated subtitles, and adds Part 1 &amp; 2 tags.
               </p>
             </div>
 
@@ -362,9 +365,9 @@ export const SeoSection: React.FC<SeoSectionProps> = ({ onLoadDemo }) => {
               <div className="w-8 h-8 rounded-xl bg-emerald-500/15 border border-emerald-500/30 flex items-center justify-center text-emerald-400 font-black text-xs">
                 3
               </div>
-              <h4 className="text-xs sm:text-sm font-bold text-white">Download in 1080p HD</h4>
+              <h3 className="text-xs sm:text-sm font-bold text-white">Export Clean 1080p Shorts</h3>
               <p className="text-[11px] text-zinc-400 leading-relaxed">
-                Fast render with zero watermark, ready to go viral on YouTube, Reels & TikTok.
+                Fast short clip maker render with zero watermark, ready for YouTube Shorts, Reels &amp; TikTok.
               </p>
             </div>
           </div>
@@ -374,9 +377,9 @@ export const SeoSection: React.FC<SeoSectionProps> = ({ onLoadDemo }) => {
         <div className="space-y-3">
           <SocialGif />
           <div className="text-center max-w-xl mx-auto">
-            <h3 className="text-base sm:text-lg font-bold text-white">Publish Everywhere in 1-Click</h3>
+            <h2 className="text-base sm:text-lg font-bold text-white">All-in-One AI Clip Maker for YouTube Shorts, Reels &amp; TikTok</h2>
             <p className="text-xs text-zinc-400 mt-1 leading-relaxed">
-              Export in 9:16 vertical for Shorts, Reels & TikTok, 1:1 square for feeds, or 16:9 widescreen. Maintain 100% video clarity without cropping.
+              Convert long to short videos with our clip generator in 9:16 vertical for Shorts, Reels &amp; TikTok, 1:1 square for feeds, or 16:9 widescreen without losing clarity.
             </p>
           </div>
         </div>
@@ -384,8 +387,8 @@ export const SeoSection: React.FC<SeoSectionProps> = ({ onLoadDemo }) => {
         {/* Compact FAQ Accordion */}
         <div className="space-y-3 pb-2">
           <div className="text-center">
-            <h3 className="text-lg sm:text-xl font-bold text-white tracking-tight">Frequently Asked Questions</h3>
-            <p className="text-xs text-zinc-400 mt-0.5">Quick answers to common questions</p>
+            <h2 className="text-lg sm:text-xl font-bold text-white tracking-tight">Frequently Asked Questions</h2>
+            <p className="text-xs text-zinc-400 mt-0.5">Quick answers about our video to shorts converter AI and free clipping trial</p>
           </div>
 
           <div className="space-y-2">
@@ -448,7 +451,7 @@ export const SeoSection: React.FC<SeoSectionProps> = ({ onLoadDemo }) => {
                 ₹0 / ₹49 / ₹99
               </div>
               <div className="text-[9px] font-medium text-zinc-400 mt-0.5 leading-tight">
-                $0 / $4.99 / $9.99 USD
+                $0 / $4.99 / $8.99 USD
               </div>
             </div>
           </Link>
@@ -512,11 +515,13 @@ export const SeoSection: React.FC<SeoSectionProps> = ({ onLoadDemo }) => {
 
         {/* Legal & Compliance Quick Links */}
         <div className="max-w-5xl mx-auto mt-5 pt-4 border-t border-zinc-900/90 flex flex-wrap items-center justify-between gap-3 text-[11px] text-zinc-500">
-          <p>© 2026 ViralClip AI. All rights reserved. Built for high-growth creators.</p>
+          <p>© 2026–2027 ViralClip AI. All rights reserved. Built for high-growth creators.</p>
           <div className="flex items-center gap-4 flex-wrap font-medium">
             <Link to="/about" className="text-zinc-400 hover:text-white transition-colors">About Us</Link>
             <Link to="/blog" className="text-zinc-400 hover:text-white transition-colors">Viral Guides</Link>
-            <Link to="/pricing" className="text-zinc-400 hover:text-white transition-colors">Pricing (₹49 / $5)</Link>
+            <Link to="/blog/how-to-turn-long-videos-into-viral-shorts" className="text-zinc-400 hover:text-white transition-colors">Long Videos to Shorts Guide</Link>
+            <Link to="/blog/best-ai-clip-generator-for-youtube-reels" className="text-zinc-400 hover:text-white transition-colors">Best AI Clip Generator</Link>
+            <Link to="/pricing" className="text-zinc-400 hover:text-white transition-colors">Pricing (₹49 / $4.99)</Link>
             <Link to="/privacy-policy" className="text-zinc-400 hover:text-white transition-colors">Privacy Policy</Link>
             <Link to="/terms" className="text-zinc-400 hover:text-white transition-colors">Terms</Link>
             <Link to="/refund-policy" className="text-zinc-400 hover:text-white transition-colors">Refund Policy</Link>

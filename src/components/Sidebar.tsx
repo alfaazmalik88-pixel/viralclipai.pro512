@@ -35,7 +35,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
                 "flex flex-col items-center justify-center gap-1.5 p-2 md:py-3.5 rounded-2xl transition-all duration-200 flex-1 md:flex-none font-semibold cursor-pointer relative group",
                 isActive
                   ? "text-indigo-400 bg-indigo-500/15 shadow-sm shadow-indigo-500/20"
-                  : "text-zinc-500 hover:text-zinc-200 hover:bg-zinc-900/60"
+                  : "text-zinc-300 hover:text-white hover:bg-zinc-900/60"
               )}
             >
               {/* Active Left/Top Indicator Pill */}

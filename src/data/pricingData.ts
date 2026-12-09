@@ -7,6 +7,7 @@ export interface PricingTier {
   badge?: string;
   popular?: boolean;
   clipsCredit: string;
+  creditNote?: string;
   totalExport: string;
   supports4K?: boolean;
   features: string[];
@@ -25,7 +26,7 @@ export const PRICING_INR: PricingTier[] = [
     clipsCredit: '5 Free Mins',
     totalExport: '5 Mins One-Time Welcome Trial • Zero Watermark',
     features: [
-      '5 Minutes One-Time Trial',
+      '5 Mins One-Time Trial',
       '1080p Full HD Video',
       'Zero Watermark Guaranteed',
       'Alex Hormozi Captions',
@@ -39,10 +40,10 @@ export const PRICING_INR: PricingTier[] = [
     price: '₹49',
     numericPrice: 49,
     period: 'one-time',
-    clipsCredit: '30 Minutes',
+    clipsCredit: '30 Mins',
     totalExport: '30 Mins Video Processing',
     features: [
-      '30 Minutes Processing',
+      '30 Mins Processing',
       '1080p Full HD • Zero Watermark',
       'Part 1, Part 2 Series Tags',
       'Credits Never Expire'
@@ -57,10 +58,10 @@ export const PRICING_INR: PricingTier[] = [
     period: 'one-time',
     popular: true,
     badge: 'Popular',
-    clipsCredit: '60 Minutes',
+    clipsCredit: '60 Mins',
     totalExport: '60 Mins Video Processing',
     features: [
-      '60 Minutes Processing',
+      '60 Mins Processing',
       '1080p Full HD • Zero Watermark',
       'Fast Cloud Processing',
       'Multi-Platform Formats'
@@ -94,10 +95,10 @@ export const PRICING_INR: PricingTier[] = [
     period: 'one-time',
     badge: '4K Upload • Agency',
     supports4K: true,
-    clipsCredit: '500 Minutes',
+    clipsCredit: '500 Mins',
     totalExport: '500 Mins Video Processing',
     features: [
-      '500 Minutes Processing',
+      '500 Mins Processing',
       '4K Video Upload Enabled',
       '1080p Full HD • Zero Watermark',
       'VIP Priority Pipeline'
@@ -122,7 +123,7 @@ export const PRICING_USD: PricingTier[] = [
     clipsCredit: '5 Free Mins',
     totalExport: '5 Mins One-Time Welcome Trial • Zero Watermark',
     features: [
-      '5 Minutes One-Time Trial',
+      '5 Mins One-Time Trial',
       '1080p Full HD Video',
       'Zero Watermark Guaranteed',
       'Alex Hormozi Captions',
@@ -132,74 +133,82 @@ export const PRICING_USD: PricingTier[] = [
   },
   {
     id: 'starter',
-    name: 'Starter Pack',
-    price: '$5',
-    numericPrice: 5,
-    period: 'one-time',
-    clipsCredit: '30 Minutes',
-    totalExport: '30 Mins Video Processing',
+    name: 'Starter Plan',
+    price: '$4.99',
+    numericPrice: 4.99,
+    period: 'month',
+    clipsCredit: '60 Minutes / month',
+    creditNote: 'Resets monthly',
+    totalExport: '60 Minutes / month (Resets monthly)',
     features: [
-      '30 Minutes Processing',
-      '1080p Full HD • Zero Watermark',
+      '60 Minutes Video Processing / month',
+      '1080p Full HD Export',
+      'Zero Watermark Guaranteed',
       'Part 1, Part 2 Series Tags',
-      'Credits Never Expire'
+      'Standard Cloud Render'
     ],
-    ctaText: 'Pay $5 USD'
+    ctaText: 'Subscribe Now'
   },
   {
     id: 'creator',
-    name: 'Creator Pack',
-    price: '$9.99',
-    numericPrice: 9.99,
-    period: 'one-time',
+    name: 'Creator Plan',
+    price: '$8.99',
+    numericPrice: 8.99,
+    period: 'month',
     popular: true,
-    badge: 'Popular',
-    clipsCredit: '90 Minutes',
-    totalExport: '90 Mins Video Processing',
+    badge: 'POPULAR',
+    clipsCredit: '180 Minutes / month',
+    creditNote: 'Resets monthly',
+    totalExport: '180 Minutes / month (Resets monthly)',
     features: [
-      '90 Minutes Processing',
-      '1080p Full HD • Zero Watermark',
+      '180 Minutes Video Processing / month',
+      '1080p Full HD Export',
+      'Zero Watermark Guaranteed',
       'Fast Cloud Processing',
-      'Multi-Platform Formats'
+      'Multi-Platform Formats (Shorts, Reels, TikTok)'
     ],
-    ctaText: 'Pay $9.99 USD'
+    ctaText: 'Subscribe Now'
   },
   {
     id: 'pro',
-    name: 'Pro Pack',
-    price: '$19.99',
-    numericPrice: 19.99,
-    period: 'one-time',
-    badge: '4K Upload',
+    name: 'Pro Plan',
+    price: '$14.99',
+    numericPrice: 14.99,
+    period: 'month',
+    badge: 'BEST VALUE',
     supports4K: true,
-    clipsCredit: '160m (1080p) / 50m (4K)',
-    totalExport: '160 Mins 1080p OR 50 Mins 4K',
+    clipsCredit: '450 Minutes / month',
+    creditNote: 'Resets monthly',
+    totalExport: '450 Minutes / month (Resets monthly)',
     features: [
+      '450 Minutes Video Processing / month',
       '4K Video Upload Support',
-      '160 Mins 1080p / 50 Mins 4K',
-      '1080p Full HD • Zero Watermark',
+      '1080p Full HD Export',
+      'Zero Watermark Guaranteed',
       'VIP High-Speed Render',
       'Commercial License'
     ],
-    ctaText: 'Pay $19.99 USD'
+    ctaText: 'Subscribe Now'
   },
   {
     id: 'agency',
-    name: 'Agency Pack',
-    price: '$39.99',
-    numericPrice: 39.99,
-    period: 'one-time',
-    badge: '4K Upload • Agency',
+    name: 'Agency Plan',
+    price: '$29.99',
+    numericPrice: 29.99,
+    period: 'month',
     supports4K: true,
-    clipsCredit: '500 Minutes',
-    totalExport: '500 Mins Video Processing',
+    clipsCredit: '1,000 Minutes / month',
+    creditNote: 'Resets monthly',
+    totalExport: '1,000 Minutes / month (Resets monthly)',
     features: [
-      '500 Minutes Processing',
+      '1,000 Minutes Video Processing / month',
       '4K Video Upload Enabled',
-      '1080p Full HD • Zero Watermark',
-      'VIP Priority Pipeline'
+      '1080p Full HD Export',
+      'Zero Watermark Guaranteed',
+      'VIP Priority Pipeline',
+      'Commercial License'
     ],
-    ctaText: 'Pay $39.99 USD'
+    ctaText: 'Subscribe Now'
   }
 ];
 

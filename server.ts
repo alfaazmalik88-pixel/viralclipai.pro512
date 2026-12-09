@@ -7,7 +7,7 @@ import fs from 'fs';
 import cors from 'cors';
 import { createServer as createViteServer } from 'vite';
 import Groq from 'groq-sdk';
-import { injectRouteSeo, getRouteMetadata, CANONICAL_ALIAS_MAP } from './src/serverSeoHelper';
+import { injectRouteSeo, getRouteMetadata, CANONICAL_ALIAS_MAP, STATIC_ROUTE_METADATA } from './src/serverSeoHelper';
 import { DEMO_PRELOADED_SUBTITLES } from './src/data/demoSubtitles';
 
 const app = express();
@@ -277,7 +277,7 @@ app.post('/api/create-whop-checkout', async (req, res) => {
     const planEnvKey = `WHOP_PLAN_${(planId || 'starter').toUpperCase()}`;
     const configuredPlanLink = process.env[planEnvKey] || process.env.WHOP_CHECKOUT_URL || '';
 
-    const cleanAmount = parseFloat(String(amount || '5').replace(/[^0-9.]/g, '')) || 5;
+    const cleanAmount = parseFloat(String(amount || '4.99').replace(/[^0-9.]/g, '')) || 4.99;
 
     // 1. Direct configured Whop plan link or custom Whop checkout link
     if (configuredPlanLink && configuredPlanLink.trim() !== '') {
@@ -1548,9 +1548,9 @@ async function startServer() {
       targetPath = targetPath.toLowerCase();
     }
 
-    // 3. Handle /guides/:slug or /blog/:slug prefixes -> /:slug
+    // 3. Handle /guides/:slug or /blog/:slug prefixes -> /:slug (unless explicitly registered as a canonical /blog/ route)
     const blogGuideMatch = targetPath.match(/^\/(?:guides|blog)\/([^/]+)$/);
-    if (blogGuideMatch) {
+    if (blogGuideMatch && !STATIC_ROUTE_METADATA[targetPath]) {
       const slug = blogGuideMatch[1];
       targetPath = `/${slug}`;
     }

@@ -122,7 +122,7 @@ export const RefundPolicy = () => {
 
           <CallToActionBanner 
             title="Try ViralClip AI Risk-Free"
-            subtitle="Start with our 5 minutes free trial. No card required, zero commitments."
+            subtitle="Start with our 5 Mins free trial. No card required, zero commitments."
           />
         </div>
       </div>

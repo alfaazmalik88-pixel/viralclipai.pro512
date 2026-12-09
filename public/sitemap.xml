@@ -82,8 +82,22 @@
   </url>
 
   <!-- ========================================================================= -->
-  <!-- 2. VIRAL GROWTH & CAPTION STRATEGY GUIDES (5 Unique Pages)                -->
+  <!-- 2. VIRAL GROWTH & CAPTION STRATEGY GUIDES (7 Unique Pages)                -->
   <!-- ========================================================================= -->
+  <url>
+    <loc>https://viralclipai.pro/blog/how-to-turn-long-videos-into-viral-shorts</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+  </url>
+
+  <url>
+    <loc>https://viralclipai.pro/blog/best-ai-clip-generator-for-youtube-reels</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+  </url>
+
   <url>
     <loc>https://viralclipai.pro/how-to-convert-long-youtube-videos-into-viral-shorts</loc>
     <lastmod>2026-11-11</lastmod>

@@ -46,7 +46,7 @@ export const Contact = () => {
 
           <CallToActionBanner 
             title="Have a Video Ready to Edit?"
-            subtitle="Start converting your long video into high-retention viral shorts with our 5 minutes free trial."
+            subtitle="Start converting your long video into high-retention viral shorts with our 5 Mins free trial."
           />
         </div>
       </div>

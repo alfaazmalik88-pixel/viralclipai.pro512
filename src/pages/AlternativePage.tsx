@@ -72,9 +72,9 @@ const ALTERNATIVE_CONFIGS: Record<AlternativeToolKey, AlternativeConfig> = {
   opus: {
     slug: 'opus-clip-alternative',
     competitorName: 'Opus Clip',
-    heroBadge: '#1 Rated Opus Clip Alternative 2026',
-    seoTitle: 'Best Opus Clip Alternative (2026) – No Auto-Debit, Pay-As-You-Go ($5 / ₹49)',
-    metaDescription: 'Looking for the best Opus Clip alternative? Avoid $15–$29/mo recurring subscriptions and expiring credits. ViralClip AI offers pay-as-you-go from ₹49 ($5), lifetime credits, 1080p Full HD export & zero watermark.',
+    heroBadge: '#1 Rated Opus Clip Alternative 2026–2027',
+    seoTitle: 'Best Opus Clip Alternative (2026–2027) – No Auto-Debit, Pay-As-You-Go ($4.99 / ₹49)',
+    metaDescription: 'Looking for the best Opus Clip alternative? Avoid $15–$29/mo recurring subscriptions and expiring credits. ViralClip AI offers pay-as-you-go from ₹49 ($4.99), lifetime credits, 1080p Full HD export & zero watermark.',
     headlinePrefix: 'The Best',
     highlightedHeadline: 'Opus Clip Alternative',
     headlineSuffix: 'Without Monthly Subscription Traps',
@@ -103,7 +103,7 @@ const ALTERNATIVE_CONFIGS: Record<AlternativeToolKey, AlternativeConfig> = {
       { title: 'No Surprise Card Charges', desc: 'We never auto-debit your bank card. When you want more minutes, you click to pay on your own terms.', icon: 'Shield' }
     ],
     faqs: [
-      { q: 'Why is ViralClip AI the top Opus Clip alternative in 2026?', a: 'ViralClip AI provides the same viral AI highlight detection and dynamic subtitles as Opus Clip, but eliminates monthly subscription traps. Plans start at ₹49 / $4.99 with no auto-debit, lifetime credit validity, and 100% watermark-free exports.' },
+      { q: 'Why is ViralClip AI the top Opus Clip alternative in 2026–2027?', a: 'ViralClip AI provides the same viral AI highlight detection and dynamic subtitles as Opus Clip, but eliminates monthly subscription traps. Plans start at ₹49 / $4.99 with no auto-debit, lifetime credit validity, and 100% watermark-free exports.' },
       { q: 'Do unused minutes expire like they do on Opus Clip?', a: 'No! All minutes purchased on ViralClip AI have lifetime validity and will stay in your account forever until you use them.' },
       { q: 'Can I test ViralClip AI for free before buying?', a: 'Yes! Every creator gets 5 free processing minutes upon signup with zero credit card required. You can upload, edit, and export a clean 1080p video.' },
       { q: 'How does ViralClip AI compare in video quality?', a: 'ViralClip AI exports in crisp 1080p Full HD with high-contrast drop-shadow subtitles and zero watermark, matching or exceeding Opus Clip’s Pro tier.' }
@@ -114,7 +114,7 @@ const ALTERNATIVE_CONFIGS: Record<AlternativeToolKey, AlternativeConfig> = {
     competitorName: 'Submagic',
     heroBadge: '#1 Submagic Alternative for Short-Form Creators',
     seoTitle: 'Best Submagic Alternative – Free Hormozi Captions & 1080p Export (Zero Watermark)',
-    metaDescription: 'Why pay Submagic $20/month just for captions? ViralClip AI combines 1-click AI video clipping with authentic Alex Hormozi animated kinetic subtitles & 1080p clean export from ₹49 ($5).',
+    metaDescription: 'Why pay Submagic $20/month just for captions? ViralClip AI combines 1-click AI video clipping with authentic Alex Hormozi animated kinetic subtitles & 1080p clean export from ₹49 ($4.99).',
     headlinePrefix: 'The All-in-One',
     highlightedHeadline: 'Submagic Alternative',
     headlineSuffix: 'With Free Hormozi Captions & 1080p Export',
@@ -151,9 +151,9 @@ const ALTERNATIVE_CONFIGS: Record<AlternativeToolKey, AlternativeConfig> = {
   klap: {
     slug: 'klap-alternative',
     competitorName: 'Klap.app',
-    heroBadge: '#1 Cheapest Klap.app Alternative 2026',
+    heroBadge: '#1 Cheapest Klap.app Alternative 2026–2027',
     seoTitle: 'Cheapest Klap.app Alternative for YouTube Shorts & Reels (Zero Watermark)',
-    metaDescription: 'Frustrated by Klap.app’s $29/mo starter fee and heavy free watermarks? ViralClip AI offers 10+ AI shorts, 9:16 reframing, and clean 1080p downloads starting from ₹49 ($5).',
+    metaDescription: 'Frustrated by Klap.app’s $29/mo starter fee and heavy free watermarks? ViralClip AI offers 10+ AI shorts, 9:16 reframing, and clean 1080p downloads starting from ₹49 ($4.99).',
     headlinePrefix: 'The Most Affordable',
     highlightedHeadline: 'Klap.app Alternative',
     headlineSuffix: 'For YouTube Shorts & Reels Creators',
@@ -189,9 +189,9 @@ const ALTERNATIVE_CONFIGS: Record<AlternativeToolKey, AlternativeConfig> = {
   vizard: {
     slug: 'vizard-alternative',
     competitorName: 'Vizard AI',
-    heroBadge: '#1 Fastest Vizard AI Alternative 2026',
+    heroBadge: '#1 Fastest Vizard AI Alternative 2026–2027',
     seoTitle: 'Faster, Simpler Vizard Alternative – 1-Click Viral Moments Detection',
-    metaDescription: 'Frustrated by Vizard AI’s complex timeline editor and slow rendering queues? ViralClip AI auto-detects high-retention podcast highlights in 1 click with instant trimming from ₹49 ($5).',
+    metaDescription: 'Frustrated by Vizard AI’s complex timeline editor and slow rendering queues? ViralClip AI auto-detects high-retention podcast highlights in 1 click with instant trimming from ₹49 ($4.99).',
     headlinePrefix: 'The Faster & Simpler',
     highlightedHeadline: 'Vizard AI Alternative',
     headlineSuffix: 'With 1-Click Viral Detection & Instant Render',
@@ -345,7 +345,7 @@ export const AlternativePage: React.FC<AlternativePageProps> = ({ tool }) => {
               className="bg-gradient-to-r from-indigo-600 via-indigo-500 to-purple-600 hover:opacity-95 text-white text-xs sm:text-sm font-bold px-4 py-2 rounded-xl shadow-lg shadow-indigo-600/30 flex items-center gap-1.5 transition-all cursor-pointer active:scale-95"
             >
               <Sparkles className="w-3.5 h-3.5 text-amber-300" />
-              <span>Get 5 Free Minutes</span>
+              <span>Get 5 Free Mins</span>
             </button>
           </div>
         </div>
@@ -407,7 +407,7 @@ export const AlternativePage: React.FC<AlternativePageProps> = ({ tool }) => {
               className="w-full sm:w-auto bg-gradient-to-r from-indigo-600 via-indigo-500 to-purple-600 hover:opacity-95 active:scale-95 text-white font-extrabold text-sm sm:text-base py-3.5 px-8 rounded-2xl shadow-xl shadow-indigo-600/30 flex items-center justify-center gap-2 transition-all cursor-pointer"
             >
               <Sparkles className="w-4 h-4 text-amber-300" />
-              <span>Start Free (5 Minutes Included)</span>
+              <span>Start Free (5 Mins Included)</span>
               <ArrowRight className="w-4 h-4" />
             </button>
             <Link

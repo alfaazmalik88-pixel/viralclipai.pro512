@@ -54,7 +54,7 @@ export const TermsOfService = () => {
 
           <CallToActionBanner 
             title="Start Creating High-Impact Shorts"
-            subtitle="Ready to grow on YouTube Shorts, Instagram Reels & TikTok? Claim your 5 free minutes trial now."
+            subtitle="Ready to grow on YouTube Shorts, Instagram Reels & TikTok? Claim your 5 Free Mins trial now."
           />
         </div>
       </div>
